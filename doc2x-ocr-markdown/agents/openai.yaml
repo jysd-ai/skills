@@ -1,0 +1,4 @@
+interface:
+  display_name: "Doc2X OCR Markdown"
+  short_description: "Convert PDFs and images to Markdown with extracted images"
+  default_prompt: "Use Doc2X API with DOC2X_APIKEY to OCR PDF or image files into Markdown and extract embedded images."
